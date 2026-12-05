@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    color: black;
+    background-color: lightgray;
+}
+.profile {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+}
+#heading {
+    color: darkred;
+    text-align: center;
+}
+a[href] {
+    color: blue;
+}
+.profile p {
+    font-size: 18px;
+}
+.info {
+    color: green;
+    font-weight: bold;
+}
+#message {
+    color: purple;
+}
