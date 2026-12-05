@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    background-color: lightyellow;
+    text-align: center;
+}
+.menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    border: 2px solid brown;
+    flex: 1 1 200px;
+}
+#dimsums img {
+    height: 250px;
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
