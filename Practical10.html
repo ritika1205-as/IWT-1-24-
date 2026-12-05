@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara Student Portal</title>
+</head>
+<body style="font-family: Arial; text-align: center;">
+    <header style="background-color: darkred; color: white;">
+        <h1>Chitkara University</h1>
+        <p>Student Portal</p>
+    </header>
+    <nav aria-label="Main navigation" style="background-color: darkred; text-align: center;">
+        <a href="#home">Home</a> |
+        <a href="#profile">Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+    <main>
+        <section id="home">
+            <h2>Welcome to Student Portal</h2>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXrb-lGH4GFA-sw-mYvRt7e9jMTt5GkK9Du4mX9Q1p6Q&s=10" alt="Chitkara University campus">
+            <p>Access your academic information and student services.</p>
+        </section>
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <p>Name: Ritika</p>
+            <p>Course: B.Tech CSE</p>
+            <p>Semester: 1</p>
+        </section>
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>Fundamentals of Computer Science</li>
+                <li>Introduction to Web Technology</li>
+                <li>Linear Algebra and Calculus</li>
+                <li>Structured Programming in C</li>
+            </ul>
+        </section>
+        <section id="feedback">
+            <h2>Feedback Form</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+                <label for="message">Feedback:</label>
+                <textarea id="message" name="message" rows="4" required></textarea><br>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+            <p role="status">Thank you for visiting the portal!</p>
+        </section>
+    </main>
+    <footer style="background-color: darkred; color: white;">
+        <p>&copy; 2026 Chitkara University</p>
+    </footer>
+</body>
+</html>
