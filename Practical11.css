@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    margin: 20px;
+}
+h1 {
+    font-size: 30px;
+}
+ul {
+    color: blue;
+    font-size: 20px;
+}
+#message {
+    color: darkred;
+    font-weight: bold;
+    text-decoration: underline;
+}
